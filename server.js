@@ -166,7 +166,7 @@ function router(req, res) {
   }
 
   const parsed = url.parse(req.url, true);
-  const pathname = parsed.pathname.replace(/\/$/, "") || "/"; // strip trailing slash
+  const pathname = parsed.pathname.replace(/\/$/, ""); // strip trailing slash
   const query = parsed.query;
 
   // ── GET / ── API root / documentation
