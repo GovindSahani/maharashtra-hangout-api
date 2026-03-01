@@ -1,0 +1,14 @@
+{
+  "name": "maharashtra-hangout-api",
+  "version": "1.0.0",
+  "description": "API for popular hangout places in Maharashtra",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["maharashtra", "hangout", "places", "api"],
+  "license": "MIT"
+}
